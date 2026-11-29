@@ -5,9 +5,7 @@ You are checking whether this Clash Royale policy model can be finetuned into a 
 ## What you have
 
 - `standard-free-model.pt` in this repo: a PyTorch zip checkpoint, 104,083,071 bytes, sha256 `517176ed7949297c798b8bb8fd4b786d5758f0609899f2a92ce978139b77b500`. It is a pickle from a third party. Load it only with `torch.load(path, map_location="cpu", weights_only=True)`. If that fails, stop and report the error. Do not fall back to an unsafe load.
-- The model's code is NOT in this repo. It lives on the Windows laptop (host `felix-windows`, 192.168.50.171, user `123fe`) at
-  `C:\Users\123fe\AppData\Local\Clash AI\local-model\code-d69777e67580c1b4\`
-  Ask the user to copy that folder to this machine if it is not here yet. Copy only; never change the laptop's copy, a bot is using it.
+- The model's code is in `model-code/` in this repo, copied unchanged from the laptop folder `code-d69777e67580c1b4`. Paths below are relative to it.
 - The laptop runs it on Python 3.11 with torch 2.15.0+cpu. Match the Python version in a fresh virtual environment.
 - Public replay set: https://huggingface.co/datasets/VanguardX101/IL_Replay
 - A public repo that may be related: https://github.com/vegetableleaf/ClashAI
